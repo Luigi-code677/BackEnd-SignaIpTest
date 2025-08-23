@@ -13,6 +13,6 @@ Base = declarative_base()
 
 try:
     with engine.connect() as conn:
-        print("✅ Conexión a Supabase exitosa")
+        print(" Conexión a Railway exitosa")
 except Exception as e:
-    print("❌ Error conectando a Supabase:", e)
+    print(" Error conectando a Railway:", e)
