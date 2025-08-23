@@ -13,7 +13,8 @@ app = FastAPI()
 origins = [
     "http://localhost:3000",
     "https://frontend-signal-ptest-beoz5g8xj-luigi-code677s-projects.vercel.app/",
-    "https://frontend-signal-ptest.vercel.app"
+    "https://frontend-signal-ptest.vercel.app/",
+    "https://frontend-signal-ptest-15v55yijy-luigi-code677s-projects.vercel.app/"
 ]
 
 app.add_middleware(
